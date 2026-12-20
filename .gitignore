@@ -1,0 +1,13 @@
+# Dados de atendidos, usuarios e logs nunca vao para o Git
+data/*.json
+data/*.log
+*.log
+.env
+temp_*.txt
+# Scripts de depuracao/correcao pontual
+debug_*.php
+fix_*.php
+test_*.php
+diagnostico_*.php
+check_*.php
+corrigir_*.php

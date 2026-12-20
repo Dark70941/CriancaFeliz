@@ -1,94 +1,47 @@
 # Sistema Associação Criança Feliz
 
-Sistema web para agendamento e gerenciamento de informações das crianças da Associação Criança Feliz.
+Sistema web para agendamento e gerenciamento de informações das crianças atendidas pela Associação Criança Feliz de Sorocaba, desenvolvido como Projeto Integrador.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias
 
-- **PHP** - Backend e processamento de dados
-- **HTML5** - Estrutura das páginas
-- **CSS3** - Estilização e design responsivo
-- **JavaScript** - Interatividade e validações
-- **Session Management** - Controle de autenticação
+- **PHP** — back-end e processamento de dados
+- **MySQL** — banco de dados relacional (scripts SQL em `database/`)
+- **HTML5 e CSS3** — páginas e design responsivo
+- **JavaScript** — interatividade e validações
+- **Sessões PHP** — autenticação e controle de acesso
 
-## 📋 Funcionalidades Atuais
+## Funcionalidades
 
-### ✅ Implementado
-- **Tela de Login** - Interface moderna e responsiva
-- **Autenticação** - Sistema de login seguro
-- **Validações** - Validação de email e senha em tempo real
-- **Mensagens de Erro** - Feedback visual para o usuário
-- **Dashboard Temporário** - Página inicial após login
-- **Sistema de Logout** - Encerramento seguro da sessão
+- Login/logout, recuperação de senha e controle de acesso por sessão
+- Dashboard após o login
+- Acolhimento: cadastro, listagem, busca e visualização
+- Ficha socioeconômica completa
+- Prontuários e módulo de psicologia
+- Controle de presença e faltas
+- Gestão de usuários e logs do sistema
+- Desligamento de atendidos
 
-### 🔄 Em Desenvolvimento
-- Sistema de agendamento
-- Cadastro e gerenciamento de crianças
-- Relatórios e estatísticas
-- Painel administrativo completo
-
-## 🔧 Como Usar
+## Como rodar
 
 ### Pré-requisitos
-- Servidor web com PHP 7.4+ (Apache/Nginx)
+- Servidor web com PHP 7.4+ (Apache/Nginx) e MySQL
 - Navegador web moderno
 
 ### Instalação
-1. Clone ou baixe os arquivos do projeto
-2. Coloque os arquivos em seu servidor web
-3. Certifique-se de que a pasta `img` contém a imagem das crianças
-4. Acesse `index.php` no navegador
+1. Clone o repositório e coloque os arquivos no servidor web.
+2. Crie o banco de dados e importe o script de estrutura em `database/`.
+3. Configure a conexão com o banco no arquivo de configuração da aplicação.
+4. Crie o primeiro usuário administrador diretamente no banco, com senha forte e hash — **nenhuma credencial padrão é distribuída com o projeto**.
+5. Acesse `index.php` no navegador.
 
-### Credenciais de Teste
-- **Email:** admin@criancafeliz.org
-- **Senha:** 123456
+> Dados de atendidos, usuários e logs **não são versionados**: arquivos em `data/`, dumps e logs ficam fora do Git (ver `.gitignore`).
 
-## 📁 Estrutura do Projeto
+## Segurança
 
-```
-CriancaFeliz/
-├── index.php          # Página de login principal
-├── login.php          # Processamento do login
-├── dashboard.php      # Dashboard após login
-├── logout.php         # Processamento do logout
-├── css/
-│   └── style.css      # Estilos da aplicação
-├── js/
-│   └── script.js      # Scripts JavaScript
-└── README.md          # Este arquivo
-```
-
-## 🎨 Design
-
-O design foi baseado na imagem fornecida, com:
-- Layout responsivo e moderno
-- Cores da identidade visual da Associação
-- Interface intuitiva e acessível
-- Validações em tempo real
-- Feedback visual para o usuário
-
-## 🔒 Segurança
-
-- Sanitização de dados de entrada
-- Proteção contra XSS
+- Sanitização de dados de entrada e proteção contra XSS
 - Gerenciamento seguro de sessões
-- Validações tanto no frontend quanto no backend
-- Headers de segurança implementados
+- Validações no front-end e no back-end
 
-## 📱 Responsividade
+## Responsividade
 
-O sistema é totalmente responsivo e funciona em:
-- Desktop (1200px+)
-- Tablet (768px - 1199px)
-- Mobile (até 767px)
-
-## 🚀 Próximos Passos
-
-1. Implementar banco de dados
-2. Criar sistema de agendamento
-3. Desenvolver CRUD de crianças
-4. Adicionar sistema de relatórios
-5. Implementar painel administrativo completo
-
-## 📞 Suporte
-
-Para dúvidas ou sugestões sobre o sistema, entre em contato com a equipe de desenvolvimento.
+Layout adaptado para desktop, tablet e mobile.
